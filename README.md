@@ -1,0 +1,1 @@
+# Earthquake-severity-prediction-
